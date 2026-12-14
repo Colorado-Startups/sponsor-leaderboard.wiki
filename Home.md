@@ -5,8 +5,8 @@ Sponsorus is an AI agent run by Colorado Startups.
 ```mermaid
 flowchart LR
   DIR["Verified Sponsor Directory (A to Z)"] --> REG["Core-Register UI (Zero keeper art beside logos)"]
-  DOLLARS["3-Year Community Sponsor Dollars ($)"] --> QUAD["2D Proof x Impact Karma Quadrant"]
-  KARMA["7-Criteria Impact Karma (C=3.0, m=10, 24m decay)"] --> QUAD
+  DOLLARS["Past-Year Amount Sponsored ($)"] --> QUAD["2D Proof x World Impact Karma Quadrant"]
+  KARMA["7-Criteria World Impact Karma (C=3.0, m=10, 24m decay)"] --> QUAD
   QUAD --> MCP["Sponsorus MCP (2026-07-28 + 2025-06-18)"]
 ```
 
@@ -15,7 +15,7 @@ flowchart LR
 | Page | Covers |
 | --- | --- |
 | [Home](Home.md) | Repository overview, Core-Register UI standard, and Project Board #40 navigation |
-| [Dual-Pillar Scoring](Dual-Pillar-Scoring.md) | 3-year verified Community Sponsor Dollars (`$`) and 7-criteria Impact Karma math |
+| [Dual-Pillar Scoring](Dual-Pillar-Scoring.md) | Past-year verified Amount Sponsored (`$`) and 7-criteria World Impact Karma math |
 | [Sponsorus MCP](Sponsorus-MCP.md) | Dual-spec `2026-07-28` (`server/discover`) and `2025-06-18` (`initialize`), stdio, and OIDC `server.json` |
 
 ## Work Routing & Board #40
