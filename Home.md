@@ -22,16 +22,16 @@ flowchart LR
 
 | Priority / State | Item | Target |
 | --- | --- | --- |
-| `Todo` (`P1`) | `#12` Publish `io.github.Colorado-Startups/sponsorus` to Official MCP Registry via OIDC | [Issue `#12`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/12) |
 | `Todo` (`P1`) | `#11` Expand verified Colorado sponsor directory beyond initial `14` organizations | [Issue `#11`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/11) |
 | `Todo` (`P2`) | `#10` Publish live Sponsorus D1 Impact Karma (`N >= 5` quorum, `m = 10`, `24m` decay) | [Issue `#10`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/10) |
 | `Todo` (`P2`) | `#9` Run March 2027 verified 3-year Community Sponsor Dollars intake -> April reveal | [Issue `#9`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/9) |
-| `Done` | `S9a` Bootstrap + `S9b` (`14` sponsors) + `S9b-pin` (`leaderbeard`) + `S9c` (`/sponsor-leaderboard/`, `/mcp/sponsorus` via `website#278`) | [Board `#40`](https://github.com/orgs/Colorado-Startups/projects/40) |
+| `Done` | `Track 12B` Verified `13/14` sponsor street addresses (ClearPivot Centennial `aero-plateau` in `PR #18`) + live D1 `/sponsor-leaderboard/nominate/` | [PR `#18`](https://github.com/Colorado-Startups/sponsor-leaderboard/pull/18) |
+| `Done` | `#12` (`PR #17`), `S9a`-`S9c` (`14` sponsors, `leaderbeard` pin, `/sponsor-leaderboard/`, `/mcp/sponsorus`) | [Board `#40`](https://github.com/orgs/Colorado-Startups/projects/40) |
 
 ## Architecture boundaries
 
 | Layer | Runtime | Public boundary |
 | --- | --- | --- |
-| Directory & Validator (`scripts/`, `data/`) | Node 24 strict TypeScript | First-party HTTPS URLs only; zero raw contracts or email addresses |
+| Directory & Validator (`scripts/`, `data/`) | Node 24 strict TypeScript | `14` verified sponsors (`13/14` street-geocoded); first-party HTTPS URLs only |
 | Edge Runtime (`worker/`) | Cloudflare Workers + D1 | Core-Register HTML UI, JSON feeds, and Streamable HTTP `/mcp` |
 | MCP Bridge (`mcp/`) | Pure TypeScript (`core.ts`, `stdio-server.ts`) | Read-only tools with AI agent disclosure in every response |
