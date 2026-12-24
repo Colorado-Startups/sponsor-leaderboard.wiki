@@ -1,6 +1,6 @@
 # Sponsor Leaderboard Visual Wiki
 
-Sponsorus is an AI agent run by Colorado Startups.
+Sponsorus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado Sponsor Leaderboard data (Brand Decision 147, [`Colorado-Startups/brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0)).
 
 ```mermaid
 flowchart LR
@@ -26,7 +26,7 @@ flowchart LR
 | `Todo` (`P1`) | `#11` Expand verified Colorado sponsor directory beyond initial `14` organizations | [Issue `#11`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/11) |
 | `Todo` (`P2`) | `#10` Publish live Sponsorus D1 Impact Karma (`N >= 5` quorum, `m = 10`, `24m` decay) | [Issue `#10`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/10) |
 | `Todo` (`P2`) | `#9` Run March 2027 verified past-year Amount Sponsored intake -> April reveal | [Issue `#9`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/9) |
-| `Done` | `S9a` Bootstrap + `S9b` (`14` sponsors) + `S9b-pin` (`leaderbeard`) + `S9c` (`/sponsor-leaderboard/`, `/mcp/sponsorus` via `website#278`) | [Board `#40`](https://github.com/orgs/Colorado-Startups/projects/40) |
+| `Done` | [`PR #27`](https://github.com/Colorado-Startups/sponsor-leaderboard/pull/27) (Hero Agents rename, `brand@v5.10.0`, Decision 147), `S9a` Bootstrap + `S9b` (`14` sponsors) + `S9b-pin` (`leaderbeard`) + `S9c` (`/sponsor-leaderboard/`, `/mcp/sponsorus` via `website#278`) | [Board `#40`](https://github.com/orgs/Colorado-Startups/projects/40) |
 
 ## Architecture boundaries
 
@@ -34,4 +34,4 @@ flowchart LR
 | --- | --- | --- |
 | Directory & Validator (`scripts/`, `data/`) | Node 24 strict TypeScript | First-party HTTPS URLs only; zero raw contracts or email addresses |
 | Edge Runtime (`worker/`) | Cloudflare Workers + D1 | Core-Register HTML UI, JSON feeds, `#rate-karma` (`karma-sponsors` / `karma_sponsors`) hook, and Streamable HTTP `/mcp` |
-| MCP Bridge (`mcp/`) | Pure TypeScript (`core.ts`, `stdio-server.ts`) | Read-only tools with AI agent disclosure in every response |
+| MCP Bridge (`mcp/`) | Pure TypeScript (`core.ts`, `stdio-server.ts`) | Read-only tools with AI-powered Hero Agent disclosure in every response |
