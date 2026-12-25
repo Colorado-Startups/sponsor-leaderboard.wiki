@@ -26,7 +26,7 @@ flowchart LR
 | `Todo` (`P1`) | `#11` Expand verified Colorado sponsor directory beyond initial `14` organizations | [Issue `#11`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/11) |
 | `Todo` (`P2`) | `#10` Publish live Sponsorus D1 Impact Karma (`N >= 5` quorum, `m = 10`, `24m` decay) | [Issue `#10`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/10) |
 | `Todo` (`P2`) | `#9` Run March 2027 verified past-year Amount Sponsored intake -> April reveal | [Issue `#9`](https://github.com/Colorado-Startups/sponsor-leaderboard/issues/9) |
-| `Done` | [`PR #27`](https://github.com/Colorado-Startups/sponsor-leaderboard/pull/27) (Hero Agents rename, `brand@v5.10.0`, Decision 147), `S9a` Bootstrap + `S9b` (`14` sponsors) + `S9b-pin` (`leaderbeard`) + `S9c` (`/sponsor-leaderboard/`, `/mcp/sponsorus` via `website#278`) | [Board `#40`](https://github.com/orgs/Colorado-Startups/projects/40) |
+| `Done` | `S9a` Bootstrap + `S9b` (`14` sponsors) + `S9b-pin` (`leaderbeard`) + `S9c` (`/sponsor-leaderboard/`, `/mcp/sponsorus` via `website#278`) | [Board `#40`](https://github.com/orgs/Colorado-Startups/projects/40) |
 
 ## Architecture boundaries
 
